@@ -65,24 +65,24 @@
 <body>
 <div class="wrap">
 <header>
-  <div class="label">Half Marathon · Sunday 13 December 2026</div>
+  <div class="label">Half Marathon · Sunday 20 December 2026</div>
   <div class="rule-heavy"></div>
   <h1 style="margin-top:24px;">Sub-30 to 21.1</h1>
-  <p class="sub">Seventeen weeks from a sub-30 5k to a half marathon, without giving up the physique. Everything lives here.</p>
+  <p class="sub">Eighteen weeks from a sub-30 5k to a half marathon, without giving up the physique. Everything lives here.</p>
 </header>
 
 <div class="count">
   <div><div class="n" id="days">—</div><div class="k">Days to race</div></div>
   <div><div class="n" id="wk">—</div><div class="k">Current week</div></div>
   <div><div class="n">42</div><div class="k">Peak km/week</div></div>
-  <div><div class="n">2:10</div><div class="k">Target time</div></div>
+  <div><div class="n">2:06</div><div class="k">Target time</div></div>
 </div>
 
 <div class="cards">
   <a class="card b" href="calendar.html">
     <span class="e">📅</span>
     <h2>119 Days</h2>
-    <p>All 17 weeks. Past days show what you actually did; today onward shows what is supposed to happen.</p>
+    <p>All 18 weeks. Past days show what you actually did; today onward shows what is supposed to happen.</p>
     <span class="when">Open this daily</span>
   </a>
   <a class="card" href="kitchen.html">
@@ -136,16 +136,16 @@
 </div>
 
 <footer>
-  Built from 354 Hevy sessions, 40 Strava runs and 1.3M Apple Health records · 1,900 kcal rising to 2,200 · ~145 g protein · Race: 13 Dec 2026
+  Built from 354 Hevy sessions, 40 Strava runs and 1.3M Apple Health records · 1,900 kcal rising to 2,200 · ~145 g protein · Race: 20 Dec 2026
 </footer>
 </div>
 <script>
 (function(){
-  var race=new Date(2026,11,13), start=new Date(2026,7,17), now=new Date();
+  var race=new Date(2026,11,20), start=new Date(2026,7,17), now=new Date();
   var d=Math.max(0,Math.ceil((race-now)/864e5));
-  var w=Math.floor((now-start)/(7*864e5))+1; if(w<1)w=1; if(w>17)w=17;
+  var w=Math.floor((now-start)/(7*864e5))+1; if(w<1)w=1; if(w>18)w=18;
   document.getElementById('days').textContent=d;
-  document.getElementById('wk').textContent=w+'/17';
+  document.getElementById('wk').textContent=w+'/18';
 })();
 </script>
 </body>
